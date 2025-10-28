@@ -6,15 +6,18 @@ Welcome to the SWaits Typst Packages organization! This is a collection of packa
 
 | Package                                                                         | Description                               |
 | ------------------------------------------------------------------------------- | ----------------------------------------- |
-| [codly-languages](https://github.com/swaits-typst-packages/codly-languages)     | Language definitions and icons for Codly  |
-| [easy-typography](https://github.com/swaits-typst-packages/easy-typography)     | Easy typography utilities for Typst       |
-| [finely-crafted-cv](https://github.com/swaits-typst-packages/finely-crafted-cv) | Beautiful CV/Resume template for Typst    |
-| [glossy](https://github.com/swaits-typst-packages/glossy)                       | Glossary management for Typst documents   |
-| [pro-letter](https://github.com/swaits-typst-packages/pro-letter)               | Professional letter template for Typst    |
-| [rfc-vibe](https://github.com/swaits-typst-packages/rfc-vibe)                   | RFC-style document template for Typst     |
-| [run-liners](https://github.com/swaits-typst-packages/run-liners)               | Line numbering and highlighting for Typst |
-| [swank-tex](https://github.com/swaits-typst-packages/swank-tex)                 | LaTeX-inspired styling for Typst          |
-| [tasteful-pairings](https://github.com/swaits-typst-packages/tasteful-pairings) | Font pairing suggestions for Typst        |
+| [aoran](https://github.com/swaits-typst-packages/aoran)                         | Determines correct indefinite article for a given word.             |
+| [codly-languages](https://github.com/swaits-typst-packages/codly-languages)     | Defines codly language metadata, icons, and colors.                 |
+| [easy-typography](https://github.com/swaits-typst-packages/easy-typography)     | Applies balanced typography defaults with simple customization options. |
+| [finely-crafted-cv](https://github.com/swaits-typst-packages/finely-crafted-cv) | Polished resume template with structured sections and dynamic contact styling. |
+| [glossy](https://github.com/swaits-typst-packages/glossy)                       | Lightweight glossary builder with customizable formatting and simple usage. |
+| [pluribus](https://github.com/swaits-typst-packages/pluribus)                   | Pluralization utilities.                                            |
+| [pro-letter](https://github.com/swaits-typst-packages/pro-letter)               | Professional business letter template with customizable structure and optional notary. |
+| [rfc-vibe](https://github.com/swaits-typst-packages/rfc-vibe)                   | Provides RFC keyword macros and boilerplate for normative documents. |
+| [run-liners](https://github.com/swaits-typst-packages/run-liners)               | Creates Chicago-style run-in lists, bullets, terms, and verse.      |
+| [skeleton](https://github.com/swaits-typst-packages/skeleton)                   | Starter Typst package template with docs, examples, tests, and tooling. |
+| [swank-tex](https://github.com/swaits-typst-packages/swank-tex)                 | Provides typographically correct TeX-family logos as reusable Typst functions. |
+| [tasteful-pairings](https://github.com/swaits-typst-packages/tasteful-pairings) | Curated Typst font pairings for balanced headings and body text.    |
 
 ## 🚀 Quick Start
 
